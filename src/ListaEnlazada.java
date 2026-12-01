@@ -40,7 +40,7 @@ public class ListaEnlazada<T> {
         throw new java.util.NoSuchElementException("La lista está vacía");
     }
 
-    //Guarda el primer dato de la lisa antes de eliminarlo para despues devolderlo.
+    //Guarda el primer dato de la lisa antes de eliminarlo para despues devolverlo.
     T dato = cabeza.getDato();
 
     //Actualiza la cabeza al siguiente nodo y asi se elimina el primero.
@@ -96,5 +96,26 @@ public class ListaEnlazada<T> {
 	Consulta de estado
 	Jesus Manuel
 */
+
+//Este nuevo metodo se agrega para imprimir la lista.
+public void imprimirLista() {
+
+    //Utilizamos una referencia para que la varieble "actual comience en la cabeza al empezar el ciclo cuando recorra la lista".
+    Nodo<T> actual = cabeza;
+
+    System.out.print("[ ");
+
+    //Esta ciclo While recorre la lista mientras el nodo actual no apunte a null.
+    while (actual != null) {
+
+        //Se imprime el dato que se encuentra en la variable "actual".
+        System.out.print(actual.getDato() + " ");
+
+        //Se avanza al siguiente nodo.
+        actual = actual.getSiguiente();
+    }
+
+    System.out.println("]");
+}
 
 }
