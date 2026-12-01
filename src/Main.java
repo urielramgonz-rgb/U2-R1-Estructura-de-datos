@@ -114,6 +114,7 @@ public class Main {
 
         //Lanza una excepción IndexOutOfBoundsException porque se solicita una posicion que no existe en la lista.
         //Como ya es el ultimo metodo y aqui termina el codigo dejo que se muestre la excepcion.
+        System.out.println("Se obtendra el dato 1");
         System.out.println(lista.obtener(5));
 
     }
